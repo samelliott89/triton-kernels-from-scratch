@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+
+# training artifacts: checkpoints are ~130MB each
+runs/
+
+# corpora are downloaded, not vendored (see README)
+data/*
+!data/tinyshakespeare.txt

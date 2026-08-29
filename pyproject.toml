@@ -1,0 +1,9 @@
+[project]
+name = "gpu-kernels"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=2.2.6",
+    "torch>=2.13.0",
+    "triton>=3.7.1",
+]
